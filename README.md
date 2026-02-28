@@ -63,16 +63,4 @@ Perfect Fit is a Flutter-based application designed to help tailors manage custo
 
 ---
 
-## Screenshots
 
-> _Screenshots can be added here once available, e.g., customer list, measurement entry, bottom sheet UI._
-
----
-
-## How to Run
-
-1. Clone the repository:
-
-```bash
-
-```

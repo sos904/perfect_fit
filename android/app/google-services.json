@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "95366932708",
+    "project_id": "baffoepoloproduction",
+    "storage_bucket": "baffoepoloproduction.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:95366932708:android:9aa4b4c3f5ccc6c9eda4f1",
+        "android_client_info": {
+          "package_name": "com.example.klassics_measurements"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA25wU0fAr3LGh-FEXh42Tf9hwuhVYtWU8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
